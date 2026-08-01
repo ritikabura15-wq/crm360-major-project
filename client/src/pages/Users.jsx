@@ -12,7 +12,7 @@ function Users() {
   // ================= GET USERS =================
   const fetchUsers = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/users");
+      const response = await fetch("https://crm360-major-project.onrender.com/api/users");
 
       const data = await response.json();
 
@@ -37,7 +37,7 @@ function Users() {
   const updateRole = async (id, role) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/users/role/${id}`,
+        `https://crm360-major-project.onrender.com/api/users/role/${id}`,
         {
           method: "PUT",
           headers: {

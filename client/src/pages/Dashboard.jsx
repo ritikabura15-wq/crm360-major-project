@@ -21,9 +21,9 @@ function Dashboard() {
   const fetchCounts = async () => {
     try {
       const [customerRes, leadRes, taskRes] = await Promise.all([
-        fetch("http://localhost:5000/api/customers/count"),
-        fetch("http://localhost:5000/api/leads/count"),
-        fetch("http://localhost:5000/api/tasks/count"),
+        fetch("https://crm360-major-project.onrender.com/api/customers/count"),
+        fetch("https://crm360-major-project.onrender.com/api/leads/count"),
+        fetch("https://crm360-major-project.onrender.com/api/tasks/count"),
       ]);
 
       const customerData = await customerRes.json();

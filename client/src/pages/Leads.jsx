@@ -15,7 +15,7 @@ function Leads() {
 
   const fetchLeads = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/leads");
+      const response = await fetch("https://crm360-major-project.onrender.com/api/leads");
       const data = await response.json();
       setLeads(data);
     } catch (error) {
@@ -39,7 +39,7 @@ function Leads() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/leads",
+        "https://crm360-major-project.onrender.com/api/leads",
         {
           method: "POST",
           headers: {
@@ -76,7 +76,7 @@ function Leads() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/leads/convert/${id}`,
+        `https://crm360-major-project.onrender.com/api/leads/convert/${id}`,
         {
           method: "POST",
         }
@@ -100,7 +100,7 @@ function Leads() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/leads/${id}`,
+        `https://crm360-major-project.onrender.com/api/leads/${id}`,
         {
           method: "DELETE",
         }

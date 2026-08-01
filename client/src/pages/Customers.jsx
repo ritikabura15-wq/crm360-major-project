@@ -19,7 +19,7 @@ function Customers() {
 
   const fetchCustomers = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/customers");
+      const response = await fetch("https://crm360-major-project.onrender.com/api/customers");
       const data = await response.json();
       setCustomers(data);
     } catch (error) {
@@ -50,7 +50,7 @@ function Customers() {
 
       if (editId) {
         response = await fetch(
-          `http://localhost:5000/api/customers/${editId}`,
+          `https://crm360-major-project.onrender.com/api/customers/${editId}`,
           {
             method: "PUT",
             headers: {
@@ -61,7 +61,7 @@ function Customers() {
         );
       } else {
         response = await fetch(
-          "http://localhost:5000/api/customers",
+          "https://crm360-major-project.onrender.com/api/customers",
           {
             method: "POST",
             headers: {
@@ -122,7 +122,7 @@ function Customers() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/customers/${id}`,
+        `https://crm360-major-project.onrender.com/api/customers/${id}`,
         {
           method: "DELETE",
         }

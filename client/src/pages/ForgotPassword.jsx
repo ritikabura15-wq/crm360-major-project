@@ -30,7 +30,7 @@ function ForgotPassword() {
     try {
 
       const response = await fetch(
-        "http://localhost:5000/api/users/reset-password",
+        "https://crm360-major-project.onrender.com/api/users/reset-password",
         {
           method: "PUT",
           headers: {

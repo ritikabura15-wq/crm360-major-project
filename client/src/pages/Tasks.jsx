@@ -15,7 +15,7 @@ function Tasks() {
 
   const fetchTasks = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/tasks");
+      const response = await fetch("https://crm360-major-project.onrender.com/api/tasks");
       const data = await response.json();
       setTasks(data);
     } catch (error) {
@@ -38,7 +38,7 @@ function Tasks() {
     e.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:5000/api/tasks", {
+      const response = await fetch("https://crm360-major-project.onrender.com/api/tasks", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -74,7 +74,7 @@ function Tasks() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/tasks/${id}`,
+        `https://crm360-major-project.onrender.com/api/tasks/${id}`,
         {
           method: "PUT",
           headers: {
@@ -102,7 +102,7 @@ function Tasks() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/tasks/${id}`,
+        `https://crm360-major-project.onrender.com/api/tasks/${id}`,
         {
           method: "DELETE",
         }
