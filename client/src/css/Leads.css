@@ -1,0 +1,214 @@
+/* ================= Lead Page ================= */
+
+.lead-container {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+.lead-container h1 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.lead-container h2 {
+  margin: 30px 0 15px;
+  color: #374151;
+}
+
+/* ================= Form ================= */
+
+.lead-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.lead-form input,
+.lead-form select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: .3s;
+}
+
+.lead-form input:focus,
+.lead-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, .3);
+}
+
+/* ================= Buttons ================= */
+
+.add-btn {
+  grid-column: span 2;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= Search ================= */
+
+.search-box {
+  width: 320px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #2563eb;
+}
+
+/* ================= Table ================= */
+
+.lead-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.lead-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.lead-table th,
+.lead-table td {
+  padding: 15px;
+  text-align: center;
+}
+
+.lead-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.lead-table tbody tr:hover {
+  background: #eef4ff;
+}
+
+/* ================= Status ================= */
+
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.new {
+  background: #f59e0b;
+}
+
+.status.contacted {
+  background: #2563eb;
+}
+
+.status.qualified {
+  background: #16a34a;
+}
+
+.status.proposal-sent {
+  background: #8b5cf6;
+}
+
+.status.won {
+  background: #22c55e;
+}
+
+.status.lost {
+  background: #dc2626;
+}
+
+/* ================= Convert Button ================= */
+
+.convert-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+  margin-right: 8px;
+}
+
+.convert-btn:hover {
+  background: #15803d;
+}
+
+/* ================= Delete Button ================= */
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ================= No Data ================= */
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #6b7280;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width:768px) {
+
+  .lead-form {
+    grid-template-columns: 1fr;
+  }
+
+  .add-btn {
+    grid-column: span 1;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .lead-table {
+    font-size: 14px;
+    display: block;
+    overflow-x: auto;
+  }
+
+  .convert-btn,
+  .delete-btn {
+    margin: 4px;
+  }
+
+}

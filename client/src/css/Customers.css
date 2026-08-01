@@ -1,0 +1,189 @@
+/* ================= Customer Page ================= */
+
+.customer-container {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+.customer-container h1 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.customer-container h2 {
+  margin: 30px 0 15px;
+  color: #374151;
+}
+
+/* ================= Form ================= */
+
+.customer-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.customer-form input,
+.customer-form textarea {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: .3s;
+}
+
+.customer-form input:focus,
+.customer-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37,99,235,.3);
+}
+
+.customer-form textarea {
+  grid-column: span 2;
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* ================= Buttons ================= */
+
+.add-btn {
+  grid-column: span 2;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= Edit Button ================= */
+
+.status-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+  margin-right: 8px;
+}
+
+.status-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= Delete Button ================= */
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ================= Search ================= */
+
+.search-box {
+  width: 320px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #2563eb;
+}
+
+/* ================= Table ================= */
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.customer-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.customer-table th,
+.customer-table td {
+  padding: 15px;
+  text-align: center;
+}
+
+.customer-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.customer-table tbody tr:hover {
+  background: #eef4ff;
+}
+
+/* ================= No Data ================= */
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #6b7280;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width:768px){
+
+.customer-form{
+grid-template-columns:1fr;
+}
+
+.customer-form textarea{
+grid-column:span 1;
+}
+
+.add-btn{
+grid-column:span 1;
+}
+
+.search-box{
+width:100%;
+}
+
+.customer-table{
+font-size:14px;
+display:block;
+overflow-x:auto;
+}
+
+.status-btn,
+.delete-btn{
+margin:4px;
+}
+
+}
